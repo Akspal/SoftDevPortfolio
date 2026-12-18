@@ -695,6 +695,15 @@ main {
   margin-bottom: 0.3rem;
 }
 
+.journal-details h4:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.journal-details p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
 
 /* ==========================================================================
    SKILLS PAGE STYLES
